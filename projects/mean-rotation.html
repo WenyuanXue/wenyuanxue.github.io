@@ -1,0 +1,26 @@
+---
+layout: project
+title: Reynolds stress closure under uniform rotation
+description: When the flow spins, the Reynolds stresses rearrange.
+permalink: /projects/mean-rotation/
+---
+<picture>
+  <source srcset="/images/rotation.avif" type="image/avif" media="(prefers-reduced-motion: no-preference)">
+  <img class="side" src="/images/rotation.png" alt="Vertical vorticity in a simulation of strongly rotating turbulence: columnar vortices along the rotation axis, with swirls on the top face">
+</picture>
+
+<h2>Motivation</h2>
+<p>RANS models remain an important tool for engineering flow prediction because of their low cost. For flows with rotation, Reynolds stress transport (RST) models are needed.</p>
+<p>Classical RST closures such as LRR and SSG are linear in the rotation rate. They fail to capture the rotation effects on the stress along the rotation axis.</p>
+
+<h2>Data generation</h2>
+<p>Homogeneous turbulence in the rotating frame, with a linear forcing:</p>
+{% include equations/rotation-forcing.svg %}
+<p>A controller finds the forcing matrix <var>A</var> that holds the Reynolds stress at a prescribed target.</p>
+
+<h2>Model</h2>
+<p>A closed-form model, nonlinear in the rotation:</p>
+{% include equations/rotation-model.svg %}
+<p><var>Π</var>: pressure–strain, <var>ε</var>: dissipation, <var>b</var>: stress anisotropy, <var>Ω</var>: normalized rotation rate.</p>
+
+<p class="paper">AIAA SciTech 2027 (accepted) · <a href="https://meetings-archive.aps.org/dfd/2025/u17/5/">APS DFD 2025</a></p>

@@ -1,0 +1,96 @@
+# Homepage projects. A block can hold any number of them.
+# nav: label in the top menu.
+# page: a short explanation that opens from the picture, the title and "Read more".
+# moving: animated version of the image; visitors who turn off motion see the image. The two snapshot generators keep still pictures: moving flow would suggest that they make time series.
+# fit: "contain" shows the whole picture; otherwise it is cropped to fill its frame.
+# teaser: true shows "In progress" instead of links; status: replaces those words.
+# minor: true draws a smaller block that is not in the top menu.
+- topic: generative
+  nav: "Generative models"
+  title: "Generative models for turbulence"
+  projects:
+    - title: "Conditional generator"
+      text: "Prescribe Re and anisotropy. Can a model generate the turbulence?"
+      page: /projects/conditional-generator/
+      image: conditional-generation.png
+      alt: "Six turbulent fields: swirls get finer as the Reynolds number increases and stretch vertically as anisotropy increases"
+      teaser: true
+    - title: "Super-resolution"
+      text: "Can we learn to generate the small scales?"
+      page: /projects/super-resolution/
+      image: super-resolution.png
+      alt: "A coarse, blurred turbulent field, then the same field with its fine swirls"
+      teaser: true
+    - title: "Time trajectories"
+      text: "Can a model generate how turbulence evolves in time?"
+      image: trajectory.png
+      moving: trajectory.avif
+      alt: "A turbulent field at time t1, and the field it evolves into at time t2"
+      teaser: true
+      status: "Future direction"
+- topic: systems
+  nav: "Dynamical systems"
+  title: "Data-driven modeling of dynamical systems"
+  projects:
+    - title: "Generalized Forcing Method"
+      text: "Accurate, diverse data to fit closure models."
+      page: /projects/gfm/
+      image: gfm.jpg
+      alt: "A plume of passive scalar mixed by turbulence"
+      links:
+        - { name: "Phys. Rev. Fluids 2026", url: "https://doi.org/10.1103/52jk-xb5y" }
+        - { name: "arXiv", url: "https://arxiv.org/abs/2606.05141" }
+    - title: "Taylor dispersion"
+      text: "A new family of analytical models for a 70-year-old problem."
+      page: /projects/taylor-dispersion/
+      image: taylor.jpg
+      moving: taylor.avif
+      alt: "A tracer pulse stretched into a curved front by a parabolic pipe flow"
+      links:
+        - { name: "arXiv 2026", url: "https://arxiv.org/abs/2611.15127" }
+    - title: "Targeted moment control"
+      text: "The step from linear systems to RANS: what if the system is nonlinear?"
+      image: moment-control.png
+      moving: moment-control.avif
+      alt: "Glowing random paths that start together and split into two streams"
+      teaser: true
+- topic: rans
+  nav: "RANS modeling"
+  title: "Data-driven RANS modeling"
+  projects:
+    - title: "Mean rotation"
+      text: "When the flow spins, the Reynolds stresses rearrange."
+      page: /projects/mean-rotation/
+      image: rotation.png
+      moving: rotation.avif
+      fit: contain
+      alt: "Vertical vorticity in a simulation of strongly rotating turbulence: columnar vortices along the rotation axis, with swirls on the top face"
+      links:
+        - { name: "AIAA SciTech 2027" }
+        - { name: "APS DFD 2025", url: "https://meetings-archive.aps.org/dfd/2025/u17/5/" }
+    - title: "Wall effects"
+      text: "Near a wall, a homogeneous model needs correction."
+      page: /projects/wall-effects/
+      image: wall.png
+      fit: contain
+      alt: "Profiles above a wall: the homogeneous model departs from the simulation near the wall and agrees with it far away"
+      links:
+        - { name: "APS DFD 2026", url: "https://dfd-meeting.aps.org/dfd/2026/events/C26/5" }
+- topic: earlier
+  title: "Earlier work"
+  minor: true
+  projects:
+    - title: "Sediment transport"
+      text: "A grain rolls first, then the flow lifts it off the bed."
+      image: sediment.png
+      moving: sediment.avif
+      alt: "Particle-resolved simulation: a grain rolls over a rough bed, then lifts off as the flow speeds up"
+      links:
+        - { name: "Particle-resolved simulation, with Oliver Fringer" }
+    - title: "Fracture of anisotropic soft tissue"
+      text: "Fibers make tissue tear differently in each direction."
+      image: tissue.png
+      moving: tissue.avif
+      alt: "A notched strip of anisotropic soft tissue pulled apart: the notch opens, the crack grows across the strip and breaks it"
+      links:
+        - { name: "EMI 2023", url: "https://cm2.stanford.edu/news/cm2-group-members-participated-emi-conference-2023" }

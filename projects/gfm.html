@@ -1,0 +1,21 @@
+---
+layout: project
+title: Generalized Forcing Method
+description: Accurate, diverse data to fit closure models.
+permalink: /projects/gfm/
+---
+<img class="side" src="/images/gfm.jpg" alt="A plume of passive scalar mixed by turbulence">
+
+<h2>Motivation</h2>
+<p>Resolving every scale of a multiscale system is expensive. A reduced model solves only for averaged quantities, with a closure fitted to data.</p>
+<p>The data must be diverse, but simulations from different initial conditions rapidly collapse onto a low-dimensional set of dynamics.</p>
+
+<h2>Idea</h2>
+<p>Introduce a forcing term that excites the resolved variables, the ones the reduced model solves for. Different forcings give diverse data.</p>
+
+<h2>Method</h2>
+<p>For a linear system with state <var>c</var>:</p>
+{% include equations/gfm.svg %}
+<p>Use a zero initial condition, and force only the resolved variables. This preserves the closure relation that we fit.</p>
+
+<p class="paper"><a href="https://doi.org/10.1103/52jk-xb5y">Phys. Rev. Fluids 11, 114901 (2026)</a> · <a href="https://arxiv.org/abs/2606.05141">arXiv</a></p>

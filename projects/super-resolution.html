@@ -1,0 +1,17 @@
+---
+layout: project
+title: Super-resolution of turbulence
+description: Can we learn to generate the small scales?
+permalink: /projects/super-resolution/
+---
+<img class="side" src="/images/super-resolution.png" alt="A coarse, blurred turbulent field, then the same field with its fine swirls">
+
+<h2>Motivation</h2>
+<p>Halving the smallest resolved scale makes a simulation about sixteen times more expensive: eight times the points, twice the time steps.</p>
+
+<h2>Question</h2>
+<p>A coarse simulation misses the small scales. They are not determined by the large ones, but they are not arbitrary either. Can a generative model draw them?</p>
+{% include equations/super-resolution.svg %}
+<p><var>κ</var>: the largest resolved wavenumber.</p>
+
+<p class="paper"><span class="progress">In progress</span></p>

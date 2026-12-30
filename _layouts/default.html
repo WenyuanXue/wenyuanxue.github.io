@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% if page.title %}{{ page.title }} | {{ site.title }}{% else %}{{ site.title }} | {{ site.tagline }}{% endif %}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <meta property="og:title" content="{{ page.title | default: site.title }}">
+  <meta property="og:description" content="{{ page.description | default: site.description }}">
+  <meta property="og:image" content="{{ '/images/profile.jpeg' | absolute_url }}">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="icon" type="image/svg+xml" href="{{ '/images/favicon.svg' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
+      {% for topic in site.data.research %}
+      {% if topic.nav %}<a href="{{ topic.topic | prepend: '/#' | relative_url }}">{{ topic.nav }}</a>{% endif %}
+      {% endfor %}
+      <a href="{{ '/files/CV.pdf' | relative_url }}?v={{ site.time | date: '%s' }}">CV</a>
+    </nav>
+  </header>
+
+  <div class="page">
+    <aside>
+      <img src="{{ '/images/profile.jpeg' | relative_url }}" alt="{{ site.title }}">
+      <div>
+        <h3>{{ site.title }}</h3>
+        <p>He/him/his</p>
+        <p>Ph.D. candidate in Mechanical Engineering</p>
+        <ul>
+          <li class="place"><svg viewBox="0 0 16 16"><path d="M8 0a5.5 5.5 0 0 0-5.5 5.5C2.5 9.5 8 16 8 16s5.5-6.5 5.5-10.5A5.5 5.5 0 0 0 8 0zm0 7.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>Stanford, CA</li>
+          <li class="place"><svg viewBox="0 0 16 16"><path d="M8 0 0 4v1.5h16V4zM2 7h2v5H2zm3.3 0h2v5h-2zm3.4 0h2v5h-2zM12 7h2v5h-2zM0 13.5h16V16H0z"/></svg>Stanford University</li>
+          <li><a href="mailto:wxue@stanford.edu"><svg viewBox="0 0 16 16"><path d="M0 2.5h16v1.7L8 9.5 0 4.2zM0 6l8 5.3L16 6v7.5H0z"/></svg>Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user=RYsUhEoAAAAJ"><svg viewBox="0 0 16 16"><path d="M8 1 0 6l8 5 6.5-4.06V12H16V6zM3 9v3.2C4.2 13.7 6 14.5 8 14.5s3.8-.8 5-2.3V9l-5 3.1z"/></svg>Google Scholar</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main>
+      {{ content }}
+    </main>
+  </div>
+
+  <footer><p>&copy; {{ site.time | date: "%Y" }} {{ site.title }}</p></footer>
+</body>
+</html>

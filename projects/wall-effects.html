@@ -1,0 +1,23 @@
+---
+layout: project
+title: Reynolds stress closure near a wall
+description: Near a wall, a homogeneous model needs correction.
+permalink: /projects/wall-effects/
+---
+<img class="side" src="/images/wall.png" alt="Profiles above a wall: the homogeneous model departs from the simulation near the wall and agrees with it far away">
+
+<h2>Motivation</h2>
+<p>Reynolds stress transport (RST) models carry the stress anisotropy that eddy-viscosity closures cannot represent. For homogeneous turbulence, their closures have been studied extensively.</p>
+<p>Near a solid wall, the unclosed terms respond to several effects at once: stress anisotropy, finite Reynolds number, mean velocity gradients and wall confinement.</p>
+
+<h2>Data generation</h2>
+<p>DNS of wall-bounded turbulence without mean velocity gradients, sustained by a linear forcing:</p>
+{% include equations/wall-forcing.svg %}
+<p>The tensor <var>A</var> sets the anisotropy. Away from the wall, the homogeneous model agrees with the DNS. Near the wall, a wall correction is needed.</p>
+
+<h2>Model</h2>
+<p>Consistent with the near-wall asymptotics and the homogeneous limit:</p>
+{% include equations/wall-model.svg %}
+<p><var>D</var>: pressure–strain minus dissipation, <var>T<sup>p</sup></var>: pressure transport, <var>R</var>: Reynolds stress, <var>K</var>: turbulent kinetic energy.</p>
+
+<p class="paper"><a href="https://dfd-meeting.aps.org/dfd/2026/events/C26/5">APS DFD 2026</a></p>

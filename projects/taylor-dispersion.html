@@ -1,0 +1,26 @@
+---
+layout: project
+title: Moment-matching closure models for Taylor dispersion
+description: A new family of analytical models for a 70-year-old problem.
+permalink: /projects/taylor-dispersion/
+---
+<picture>
+  <source srcset="/images/taylor.avif" type="image/avif" media="(prefers-reduced-motion: no-preference)">
+  <img class="side" src="/images/taylor.jpg" alt="A tracer pulse stretched into a curved front by a parabolic pipe flow">
+</picture>
+
+<h2>Motivation</h2>
+<p>Shear dispersion arises from the interaction between nonuniform advection and transverse diffusion. It is important for contaminant transport in rivers and channels, chemical separation, and the design of microfluidic devices.</p>
+<p>The classical Taylor model (1953) describes the long-time spreading of the mean field, but not the earlier evolution.</p>
+
+<h2>Idea</h2>
+<p>The Taylor model applies the long-time diffusivity immediately, before the fluctuations across the pipe have developed. We add variables <var>z<sub>i</sub></var> to the mean field <var>c<sub>m</sub></var>:</p>
+{% include equations/taylor-split.svg %}
+<p>A Krylov subspace defines the basis functions <var>ϕ<sub>i</sub></var>.</p>
+
+<h2>Model</h2>
+<p>For pipe flow with one additional variable, in a frame moving with the mean flow:</p>
+{% include equations/taylor-model.svg %}
+<p><var>Pe</var> is the Péclet number. The error falls rapidly as more variables are added.</p>
+
+<p class="paper"><a href="https://arxiv.org/abs/2611.15127">arXiv:2611.15127 (2026)</a></p>

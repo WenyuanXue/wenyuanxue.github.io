@@ -1,0 +1,19 @@
+---
+layout: project
+title: Conditional generation of turbulence
+description: Prescribe Re and anisotropy. Can a model generate the turbulence?
+permalink: /projects/conditional-generator/
+---
+<img class="side" src="/images/conditional-generation.png" alt="Six turbulent fields: swirls get finer as the Reynolds number increases and stretch vertically as anisotropy increases">
+
+<h2>Motivation</h2>
+<p>A random velocity field can have exactly the energy spectrum of turbulence and still not be turbulence: on average it passes no energy from large to small scales.</p>
+<p>A simulation started from such a field needs a long initial transient before it behaves like developed turbulence.</p>
+
+<h2>Question</h2>
+<p>Prescribe the Reynolds number and the Reynolds stress anisotropy. Can a generative model draw a three-dimensional velocity field at that state?</p>
+{% include equations/conditional.svg %}
+<p><var>R</var>: Reynolds stress, <var>K</var>: turbulent kinetic energy.</p>
+<p>The test: does the field behave like turbulence when a DNS continues from it, at states the model never saw?</p>
+
+<p class="paper"><span class="progress">In progress</span></p>
